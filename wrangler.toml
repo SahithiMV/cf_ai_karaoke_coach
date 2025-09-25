@@ -1,0 +1,21 @@
+name = "cf_ai_karaoke_coach"
+main = "src/worker.ts"
+compatibility_date = "2025-09-01"
+account_id = "6868f29e8589ebad5b5428e83ab294c2"
+
+# Workers AI binding
+[[ai]]
+binding = "AI"
+
+# Durable Object for session attempts
+[[durable_objects.bindings]]
+name = "SESSION_DO"
+class_name = "SessionDO"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["SessionDO"]
+
+# Serve /public as static assets
+[assets]
+directory = "public"

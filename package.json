@@ -1,0 +1,14 @@
+{
+  "name": "cf_ai_karaoke_coach",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "wrangler": "^3.78.0"
+  }
+}
+
